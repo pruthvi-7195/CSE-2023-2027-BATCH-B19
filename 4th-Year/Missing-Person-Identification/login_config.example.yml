@@ -1,0 +1,17 @@
+credentials:
+  usernames:
+    demo_admin:
+      email: demo@example.com
+      name: Demo Administrator
+      city: Demo City
+      area: Demo Area
+      role: Admin
+      password: "REPLACE_WITH_NEW_HASH"
+
+cookie:
+  expiry_days: 1
+  key: "REPLACE_WITH_A_NEW_RANDOM_SECRET"
+  name: demo_auth_cookie
+
+preauthorized:
+  emails: []
